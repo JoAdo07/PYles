@@ -12,3 +12,9 @@ print(f"i have {quantity} cats")
 #Floats
 price=9.99
 print(f"the price of this shirt is ${price}")
+#Booleans
+is_online=True
+if is_online:
+    print("you are online")
+else:
+    print("you are offline")    
